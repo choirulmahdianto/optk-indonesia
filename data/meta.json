@@ -1,0 +1,40 @@
+{
+ "sumber": "Keputusan Kepala Badan Karantina Indonesia Nomor 571 Tahun 2025 (ditetapkan 6 Maret 2025)",
+ "dasar": "Peraturan Badan Karantina Indonesia Nomor 2 Tahun 2025",
+ "diekstrak": "2026-12-08",
+ "jumlah": 854,
+ "per_kategori": {
+  "A1": 725,
+  "A2": 129
+ },
+ "per_golongan": {
+  "A1|SERANGGA": 236,
+  "A1|TUNGAU": 24,
+  "A1|KEONG": 15,
+  "A1|SIPUT": 14,
+  "A1|NEMATODA": 66,
+  "A1|GULMA PARASITIK": 32,
+  "A1|GULMA NON PARASITIK": 7,
+  "A1|CENDAWAN": 133,
+  "A1|BAKTERI": 55,
+  "A1|MOLLICUTE": 15,
+  "A1|VIRUS": 121,
+  "A1|VIROID": 7,
+  "A2|SERANGGA": 49,
+  "A2|TUNGAU": 7,
+  "A2|KEONG": 2,
+  "A2|NEMATODA": 10,
+  "A2|GULMA NON PARASITIK": 4,
+  "A2|CENDAWAN": 30,
+  "A2|BAKTERI": 14,
+  "A2|VIRUS": 12,
+  "A2|VIROID": 1
+ },
+ "berkas": [
+  "data/optk-1.json",
+  "data/optk-2.json",
+  "data/optk-3.json",
+  "data/optk-4.json",
+  "data/optk-5.json"
+ ]
+}
